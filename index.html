@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JV Radar — Top Affiliate Partners | JVZoo & WarriorPlus</title>
+<title>JV Radar — Top 50 Affiliate Partners | JVZoo & WarriorPlus</title>
 <style>
   :root {
-    --bg: #0a0f1e;
-    --surface: #111827;
-    --surface2: #1f2937;
-    --border: #1e293b;
+    --bg: #080d1a;
+    --surface: #0f1629;
+    --surface2: #1a2238;
+    --border: #1e2d4a;
     --text: #e2e8f0;
     --muted: #64748b;
     --accent: #38bdf8;
@@ -18,1114 +18,1271 @@
     --orange: #f97316;
     --red: #ef4444;
     --purple: #a78bfa;
+    --gold: #f59e0b;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
 
-  /* HEADER */
-  .header { background: linear-gradient(135deg, #0a0f1e 0%, #1a1040 50%, #0a1628 100%); padding: 48px 24px 36px; text-align: center; border-bottom: 1px solid var(--border); }
-  .header h1 { font-size: clamp(24px, 4vw, 42px); font-weight: 800; letter-spacing: -1px; margin-bottom: 8px; }
-  .header h1 span { background: linear-gradient(90deg, #38bdf8, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-  .header p { color: var(--muted); font-size: 15px; max-width: 600px; margin: 0 auto 20px; }
-  .meta-pills { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-  .pill { background: var(--surface2); border: 1px solid var(--border); padding: 4px 14px; border-radius: 20px; font-size: 12px; color: var(--muted); }
+  .header { background: linear-gradient(135deg, #080d1a 0%, #130d2e 50%, #081628 100%); padding: 52px 24px 40px; text-align: center; border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
+  .header::before { content:''; position:absolute; inset:0; background: radial-gradient(ellipse at 50% 0%, rgba(56,189,248,.08) 0%, transparent 60%); pointer-events:none; }
+  .header h1 { font-size: clamp(26px, 5vw, 52px); font-weight: 900; letter-spacing: -2px; margin-bottom: 10px; }
+  .header h1 .grad { background: linear-gradient(90deg, #38bdf8 0%, #a78bfa 50%, #f59e0b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .header p { color: var(--muted); font-size: 15px; max-width: 580px; margin: 0 auto 24px; line-height: 1.6; }
+  .pills { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.05); border: 1px solid var(--border); padding: 4px 14px; border-radius: 20px; font-size: 12px; color: var(--muted); }
   .pill strong { color: var(--accent); }
+  .pill.you { border-color: rgba(245,158,11,.4); background: rgba(245,158,11,.07); color: var(--gold); }
+  .pill.you strong { color: var(--gold); }
 
-  /* FILTERS */
-  .filters { position: sticky; top: 0; z-index: 100; background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 24px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-  .filters input { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; color: var(--text); font-size: 13px; width: 200px; outline: none; }
-  .filters input:focus { border-color: var(--accent); }
-  .filter-btn { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 6px 14px; color: var(--muted); font-size: 12px; cursor: pointer; transition: all .15s; }
-  .filter-btn:hover, .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #000; font-weight: 600; }
-  .count-badge { margin-left: auto; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 6px 14px; font-size: 12px; color: var(--muted); }
-  .count-badge strong { color: var(--text); }
+  .stats-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--border); border-bottom: 1px solid var(--border); }
+  .stat { background: var(--surface); padding: 18px 16px; text-align: center; }
+  .stat .num { font-size: 30px; font-weight: 900; }
+  .stat .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; margin-top: 3px; }
 
-  /* STATS BAR */
-  .stats-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--border); border-bottom: 1px solid var(--border); }
-  .stat { background: var(--surface); padding: 16px 20px; text-align: center; }
-  .stat .num { font-size: 28px; font-weight: 800; color: var(--accent); }
-  .stat .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-top: 2px; }
+  .filters { position: sticky; top: 0; z-index: 100; background: rgba(8,13,26,.95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 12px 20px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .filters input { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; color: var(--text); font-size: 13px; width: 220px; outline: none; }
+  .filters input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(56,189,248,.15); }
+  .fbtn { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 7px 14px; color: var(--muted); font-size: 12px; font-weight: 500; cursor: pointer; transition: all .15s; white-space: nowrap; }
+  .fbtn:hover { border-color: var(--accent); color: var(--accent); }
+  .fbtn.active { background: var(--accent); border-color: var(--accent); color: #000; font-weight: 700; }
+  .count { margin-left: auto; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .count strong { color: var(--text); }
 
-  /* GRID */
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; padding: 24px; max-width: 1600px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; padding: 20px; max-width: 1800px; margin: 0 auto; }
 
-  /* CARD */
-  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: transform .2s, border-color .2s; display: flex; flex-direction: column; }
-  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
-  .card-header { padding: 16px 18px 12px; display: flex; align-items: flex-start; gap: 12px; }
-  .avatar { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; flex-shrink: 0; }
-  .card-title { flex: 1; }
-  .card-title h3 { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
-  .card-title .platform { font-size: 11px; color: var(--muted); }
-  .rank-badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: var(--surface2); color: var(--muted); }
-  .rank-badge.s1 { background: rgba(234,179,8,.15); color: #eab308; }
-  .rank-badge.s2 { background: rgba(56,189,248,.12); color: #38bdf8; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, border-color .2s, box-shadow .2s; }
+  .card:hover { transform: translateY(-3px); border-color: rgba(56,189,248,.4); box-shadow: 0 8px 32px rgba(0,0,0,.4); }
+  .card.you-card { border-color: rgba(245,158,11,.4); background: linear-gradient(135deg, #0f1629 0%, #1a1508 100%); }
+  .card.you-card:hover { border-color: var(--gold); box-shadow: 0 8px 32px rgba(245,158,11,.15); }
+
+  .card-header { padding: 16px 18px 10px; display: flex; align-items: flex-start; gap: 12px; }
+  .avatar { width: 46px; height: 46px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; flex-shrink: 0; letter-spacing: -.5px; }
+  .card-name h3 { font-size: 15px; font-weight: 700; line-height: 1.2; }
+  .card-name .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .rank-badge { font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 6px; white-space: nowrap; margin-left: auto; }
+  .rb-gold { background: rgba(245,158,11,.15); color: var(--gold); border: 1px solid rgba(245,158,11,.3); }
+  .rb-blue { background: rgba(56,189,248,.1); color: var(--accent); border: 1px solid rgba(56,189,248,.2); }
+  .rb-purple { background: rgba(167,139,250,.1); color: var(--purple); border: 1px solid rgba(167,139,250,.2); }
+  .rb-gray { background: rgba(100,116,139,.1); color: var(--muted); border: 1px solid var(--border); }
 
   .card-body { padding: 0 18px 14px; flex: 1; }
-  .niche-tag { display: inline-block; background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; font-size: 11px; color: var(--accent); margin-bottom: 8px; }
+  .niche-row { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .niche-tag { background: rgba(56,189,248,.08); border: 1px solid rgba(56,189,248,.15); border-radius: 6px; padding: 3px 9px; font-size: 11px; color: var(--accent); }
+  .priority-tag { font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 5px; }
+  .hot { background: rgba(239,68,68,.12); color: #f87171; border: 1px solid rgba(239,68,68,.25); }
+  .warm { background: rgba(234,179,8,.1); color: #fbbf24; border: 1px solid rgba(234,179,8,.2); }
+  .cold { background: rgba(100,116,139,.1); color: var(--muted); border: 1px solid var(--border); }
+  .you-badge { background: rgba(245,158,11,.15); color: var(--gold); border: 1px solid rgba(245,158,11,.3); font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 5px; }
 
-  .score-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
-  .score-bar-wrap { flex: 1; background: var(--surface2); border-radius: 4px; height: 6px; }
-  .score-bar { height: 6px; border-radius: 4px; transition: width .3s; }
-  .score-label { font-size: 12px; font-weight: 700; min-width: 36px; text-align: right; }
+  .score-wrap { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .score-track { flex: 1; background: var(--surface2); border-radius: 4px; height: 5px; }
+  .score-fill { height: 5px; border-radius: 4px; }
+  .score-num { font-size: 12px; font-weight: 800; min-width: 32px; text-align: right; }
 
-  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 10px; }
-  .info-item { font-size: 11px; }
-  .info-item .lbl { color: var(--muted); }
-  .info-item .val { color: var(--text); font-weight: 600; }
+  .stats-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 10px; }
+  .sm { font-size: 11px; background: var(--surface2); border-radius: 6px; padding: 6px 8px; }
+  .sm .l { color: var(--muted); font-size: 10px; }
+  .sm .v { color: var(--text); font-weight: 600; font-size: 12px; margin-top: 1px; }
 
-  .notes { font-size: 11px; color: var(--muted); line-height: 1.5; border-top: 1px solid var(--border); padding-top: 10px; margin-top: 4px; }
+  .launches { margin-bottom: 10px; }
+  .launches-lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 5px; }
+  .ltag { display: inline-block; background: rgba(167,139,250,.08); border: 1px solid rgba(167,139,250,.15); border-radius: 4px; padding: 2px 7px; font-size: 10px; color: var(--purple); margin: 2px 2px 0 0; }
+  .ltag.urgent { background: rgba(239,68,68,.1); border-color: rgba(239,68,68,.2); color: #f87171; }
 
-  .launches { margin-top: 8px; }
-  .launches .lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
-  .launch-tag { display: inline-block; background: rgba(167,139,250,.1); border: 1px solid rgba(167,139,250,.2); border-radius: 4px; padding: 2px 6px; font-size: 10px; color: var(--purple); margin: 2px 2px 0 0; }
+  .note { font-size: 11px; color: var(--muted); line-height: 1.55; border-top: 1px solid var(--border); padding-top: 10px; }
 
-  .card-footer { padding: 12px 18px; background: var(--surface2); display: flex; gap: 8px; flex-wrap: wrap; border-top: 1px solid var(--border); }
-  .btn { display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px; border-radius: 6px; font-size: 11px; font-weight: 600; text-decoration: none; transition: all .15s; }
-  .btn-primary { background: var(--accent); color: #000; }
-  .btn-primary:hover { background: #7dd3fc; }
-  .btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--muted); }
-  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-  .btn-email { background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.2); color: var(--green); }
-  .btn-email:hover { background: rgba(34,197,94,.25); }
+  .card-footer { padding: 10px 18px; background: rgba(0,0,0,.2); border-top: 1px solid var(--border); display: flex; gap: 6px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 4px; padding: 5px 11px; border-radius: 7px; font-size: 11px; font-weight: 600; text-decoration: none; transition: all .15s; border: 1px solid transparent; }
+  .btn-email { background: rgba(34,197,94,.1); border-color: rgba(34,197,94,.2); color: #4ade80; }
+  .btn-email:hover { background: rgba(34,197,94,.2); }
+  .btn-jv { background: var(--accent); color: #000; border-color: var(--accent); }
+  .btn-jv:hover { background: #7dd3fc; }
+  .btn-fb { background: rgba(56,189,248,.08); border-color: rgba(56,189,248,.15); color: var(--accent); }
+  .btn-fb:hover { border-color: var(--accent); background: rgba(56,189,248,.15); }
+  .btn-ig { background: rgba(167,139,250,.08); border-color: rgba(167,139,250,.15); color: var(--purple); }
+  .btn-ig:hover { border-color: var(--purple); }
+  .btn-site { background: rgba(100,116,139,.1); border-color: var(--border); color: var(--muted); }
+  .btn-site:hover { border-color: var(--muted); color: var(--text); }
 
-  /* Priority badge */
-  .priority { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 4px; }
-  .p-hot { background: rgba(239,68,68,.15); color: #ef4444; }
-  .p-warm { background: rgba(234,179,8,.12); color: #eab308; }
-  .p-cold { background: rgba(100,116,139,.15); color: var(--muted); }
-
-  /* HIDDEN */
   .card.hidden { display: none; }
 
-  /* FOOTER */
-  footer { text-align: center; padding: 32px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); margin-top: 24px; }
+  .section-label { grid-column: 1 / -1; padding: 8px 4px 2px; }
+  .section-label h2 { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; display: flex; align-items: center; gap: 8px; }
+  .section-label h2::after { content:''; flex:1; height:1px; background: var(--border); }
+
+  .playbook { max-width: 960px; margin: 0 auto 32px; padding: 0 20px; }
+  .playbook-inner { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 32px; }
+  .playbook-inner h2 { font-size: 17px; margin-bottom: 20px; display: flex; align-items: center; gap: 8px; }
+  .pb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media(max-width:640px){ .pb-grid { grid-template-columns:1fr; } }
+  .pb-col h3 { font-size: 12px; color: var(--accent); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 10px; }
+  .pb-col ul { list-style: none; padding: 0; }
+  .pb-col ul li { font-size: 13px; color: var(--muted); padding: 6px 0; border-bottom: 1px solid var(--border); display: flex; gap: 8px; }
+  .pb-col ul li::before { content: '→'; color: var(--accent); flex-shrink: 0; }
+  .pb-col ul li strong { color: var(--text); }
+  .template-box { background: var(--surface2); border-radius: 8px; padding: 14px; font-size: 12px; color: var(--muted); font-family: 'Courier New', monospace; line-height: 1.7; white-space: pre-wrap; }
+
+  footer { text-align: center; padding: 32px 20px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); margin-top: 8px; }
   footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
 
 <div class="header">
-  <h1>🎯 <span>JV Radar</span></h1>
-  <p>Top JVZoo & WarriorPlus affiliate partners, ranked by AI-niche relevance, launch frequency, and contactability</p>
-  <div class="meta-pills">
+  <h1>🎯 <span class="grad">JV Radar</span></h1>
+  <p>The most comprehensive list of top JVZoo & WarriorPlus affiliate partners — ranked by AI-niche relevance, launch frequency, reciprocal promo potential, and contactability.</p>
+  <div class="pills">
+    <div class="pill you">You: <strong>Adrian Isfan — #1 on this list</strong></div>
     <div class="pill">Updated <strong>Mar 29, 2026</strong></div>
-    <div class="pill"><strong>30</strong> Partners Tracked</div>
-    <div class="pill">Sources: JVZoo · WarriorPlus · MunchEye · JVNotifyPro</div>
-    <div class="pill">Your Launch: <strong>Claw Brand AI — Apr 14</strong></div>
+    <div class="pill"><strong>50</strong> Partners Tracked</div>
+    <div class="pill">Sources: JVZoo · WarriorPlus · MunchEye · JVNotifyPro · JVZoo Blog Top Lists</div>
+    <div class="pill">Your Launch: <strong>Claw Brand AI — Apr 14, 2026</strong></div>
   </div>
 </div>
 
 <div class="stats-bar">
-  <div class="stat"><div class="num">30</div><div class="lbl">Partners</div></div>
-  <div class="stat"><div class="num">12</div><div class="lbl">Contactable Direct</div></div>
-  <div class="stat"><div class="num">8</div><div class="lbl">Launching Apr–May</div></div>
-  <div class="stat"><div class="num">5</div><div class="lbl">Top 1% JVZoo</div></div>
-  <div class="stat"><div class="num">$67</div><div class="lbl">Your FE Price</div></div>
-  <div class="stat"><div class="num">50%</div><div class="lbl">Commission</div></div>
+  <div class="stat"><div class="num" style="color:var(--gold)">50</div><div class="lbl">Partners</div></div>
+  <div class="stat"><div class="num" style="color:var(--green)">18</div><div class="lbl">Direct Email</div></div>
+  <div class="stat"><div class="num" style="color:var(--red)">12</div><div class="lbl">🔥 Hot Apr–May</div></div>
+  <div class="stat"><div class="num" style="color:var(--accent)">8</div><div class="lbl">Top 1% JVZoo</div></div>
+  <div class="stat"><div class="num" style="color:var(--purple)">35</div><div class="lbl">AI/SaaS Niche</div></div>
+  <div class="stat"><div class="num" style="color:var(--yellow)">50%</div><div class="lbl">Your Commission</div></div>
 </div>
 
 <div class="filters">
-  <input type="text" id="searchInput" placeholder="🔍 Search partners, niches, notes..." oninput="filterCards()">
-  <button class="filter-btn active" onclick="filterPlatform('all', this)">All</button>
-  <button class="filter-btn" onclick="filterPlatform('JVZoo', this)">JVZoo</button>
-  <button class="filter-btn" onclick="filterPlatform('WarriorPlus', this)">WarriorPlus</button>
-  <button class="filter-btn" onclick="filterPlatform('HOT', this)">🔥 Hot Targets</button>
-  <button class="filter-btn" onclick="filterPlatform('AI', this)">🤖 AI Niche</button>
-  <div class="count-badge">Showing <strong id="countDisplay">30</strong> partners</div>
+  <input type="text" id="srch" placeholder="🔍 Search name, niche, notes..." oninput="filter()">
+  <button class="fbtn active" onclick="setF('all',this)">All (50)</button>
+  <button class="fbtn" onclick="setF('hot',this)">🔥 Hot Targets</button>
+  <button class="fbtn" onclick="setF('ai',this)">🤖 AI Niche</button>
+  <button class="fbtn" onclick="setF('jvzoo',this)">JVZoo</button>
+  <button class="fbtn" onclick="setF('wp',this)">WarriorPlus</button>
+  <button class="fbtn" onclick="setF('email',this)">✉ Has Email</button>
+  <div class="count">Showing <strong id="cnt">50</strong> partners</div>
 </div>
 
-<div class="grid" id="partnerGrid">
+<div class="grid" id="grid">
 
-  <!-- ===== TIER 1: ELITE ===== -->
+<!-- ═══════════════ YOUR CARD ═══════════════ -->
+<div class="section-label"><h2>⭐ You — The Vendor Recruiting</h2></div>
 
-  <div class="card" data-platform="JVZoo" data-tags="ai saas video hot elite">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e3a5f,#0ea5e9)">AD</div>
-      <div class="card-title">
-        <h3>Abhi Dwivedi <span class="priority p-hot">🔥 HOT</span></h3>
-        <div class="platform">JVZoo · ReelApps Founder · Dubai, UAE</div>
-      </div>
-      <span class="rank-badge s1">#1 JVZoo</span>
+<div class="card you-card" data-tags="you hot ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#2a1800,#f59e0b)">AI</div>
+    <div class="card-name">
+      <h3>Adrian Isfan <span style="font-size:11px;color:var(--gold)">← You</span></h3>
+      <div class="sub">JVZoo · CallFluent AI · Creativio AI · Claw Brand AI · Romania</div>
     </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI Video / SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:95%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div>
-        <span class="score-label" style="color:#22c55e">95</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Affiliate Sales</div><div class="val">100k+</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">8–10</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Typical FE Price</div><div class="val">$67</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">AnimationReel May 26</span>
-        <span class="launch-tag">AIBizBuilder Jun 30</span>
-        <span class="launch-tag">SalesReel Sep 29</span>
-        <span class="launch-tag">AIAgentic Oct 27</span>
-        <span class="launch-tag">CursorReel Nov 24</span>
-        <span class="launch-tag">AISites Dec 29</span>
-      </div>
-      <div class="notes">JVZoo's self-declared #1 software seller. 8-figure earner. Every top affiliate calls him "the gold standard" for reciprocal promos. Built ReelApps & KoinCart. Strong culture of promoting back those who promote him. Your best outreach target — AnimationReel May 26 is your hook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:abhi@reelapps.io">✉ abhi@reelapps.io</a>
-      <a class="btn btn-primary" href="https://www.abhidwivedi.com/" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/imabhidwivedi/" target="_blank">FB</a>
-      <a class="btn btn-secondary" href="https://www.instagram.com/abhi.dw/" target="_blank">IG</a>
-    </div>
+    <span class="rank-badge rb-gold">🏆 JVZoo Top Sellers</span>
   </div>
-
-  <div class="card" data-platform="JVZoo WarriorPlus" data-tags="ai saas video hot elite">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a3a2a,#16a34a)">KR</div>
-      <div class="card-title">
-        <h3>Karthik Ramani <span class="priority p-hot">🔥 HOT</span></h3>
-        <div class="platform">JVZoo / WarriorPlus · Jargonhandlers · India</div>
-      </div>
-      <span class="rank-badge s1">Top 1%</span>
+  <div class="card-body">
+    <div class="niche-row">
+      <span class="niche-tag">🤖 AI Voice / Brand / Image SaaS</span>
+      <span class="you-badge">YOUR PROFILE</span>
     </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI SaaS / Video / Marketing</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:93%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div>
-        <span class="score-label" style="color:#22c55e">93</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Affiliate Sales</div><div class="val">80k+</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">10–12</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Typical FE Price</div><div class="val">$37–47</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">AI AutoBots Pro 2.0 Apr 16</span>
-        <span class="launch-tag">Massfluence 2.0 May 19</span>
-        <span class="launch-tag">Marketpresso AI Jul 21</span>
-        <span class="launch-tag">Flexi Viral Sep 23</span>
-        <span class="launch-tag">Prompt Engine Pro Oct 21</span>
-        <span class="launch-tag">Adpreso AI Dec 23</span>
-      </div>
-      <div class="notes">Most prolific launcher on JVZoo. AI AutoBots Pro launches Apr 16 — 2 days after YOUR launch. Perfect reciprocal window. Often co-launches with Ben Murray. Massive, constantly active affiliate list. Contact via JVNotifyPro or Facebook DM.</div>
+    <div class="score-wrap">
+      <div class="score-track"><div class="score-fill" style="width:98%;background:linear-gradient(90deg,#f59e0b,#ef4444)"></div></div>
+      <span class="score-num" style="color:var(--gold)">98</span>
     </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:support@jargonhandlers.com">✉ support@jargonhandlers.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/karthik.ssnce" target="_blank">FB</a>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">CallFluent AI, Creativio AI, Claw Brand AI</div></div>
+      <div class="sm"><div class="l">Platform</div><div class="v">JVZoo + WarriorPlus</div></div>
+      <div class="sm"><div class="l">Commission Offered</div><div class="v">50% all funnel</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$67 (Claw Brand AI)</div></div>
     </div>
+    <div class="launches"><div class="launches-lbl">Your 2026 Launches</div>
+      <span class="ltag urgent">InstantlyClaw Mar 31</span>
+      <span class="ltag urgent">Claw Brand AI Apr 14</span>
+      <span class="ltag">BIG LAUNCH Jun 9</span>
+    </div>
+    <div class="note">JVZoo Weekly Top Sellers (Week 7, 2025) with CallFluent AI. Co-launched Mapify360 with Han Fan (Jan 2019 JVZoo High Performance Leaders). Active on MunchEye with multiple 2026 launches. Creativio AI in top sellers list Feb 2025. Strong reciprocal promo history with top-tier affiliates.</div>
   </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="seo traffic ai hot elite">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e1a3f,#7c3aed)">JZ</div>
-      <div class="card-title">
-        <h3>Joshua Zamora <span class="priority p-hot">🔥 HOT</span></h3>
-        <div class="platform">JVZoo · Synnd.com · USA</div>
-      </div>
-      <span class="rank-badge s1">Top 1%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🔍 SEO / Traffic / AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:92%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div>
-        <span class="score-label" style="color:#22c55e">92</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Affiliate Sales</div><div class="val">90k+</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">6</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Typical FE Price</div><div class="val">$35–47</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">SerpSling AI Apr 7 ← MAIL NOW</span>
-        <span class="launch-tag">2nd Launch Apr 22</span>
-        <span class="launch-tag">3rd Jun 14</span>
-        <span class="launch-tag">5th Sep 10</span>
-        <span class="launch-tag">6th Nov 12</span>
-        <span class="launch-tag">Final Dec 10</span>
-      </div>
-      <div class="notes">SerpSling AI launches Apr 7 — he's in ACTIVE JV recruitment mode THIS WEEK. If you mail hard for him Apr 7, you're first in line for Apr 14. Extremely consistent (every 6 weeks like clockwork). JV page at go.serpsling.com/jv. Outreach NOW beats everyone.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:support@synnd.com">✉ support@synnd.com</a>
-      <a class="btn btn-primary" href="https://go.serpsling.com/jv/" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/joshuazamoraonline" target="_blank">FB</a>
-    </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:isfanbogdan@gmail.com">✉ isfanbogdan@gmail.com</a>
+    <a class="btn btn-jv" href="https://callfluent.com" target="_blank">callfluent.com</a>
+    <a class="btn btn-site" href="https://muncheye.com/author/adrianisfan" target="_blank">MunchEye</a>
   </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="ai saas email hot elite">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a3f,#0284c7)">NN</div>
-      <div class="card-title">
-        <h3>Neil Napier <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · Kyvio / Mailvio · Finland</div>
-      </div>
-      <span class="rank-badge s2">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📧 Email Marketing / AI SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:88%;background:linear-gradient(90deg,#38bdf8,#0284c7)"></div></div>
-        <span class="score-label" style="color:#38bdf8">88</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Best Launch</div><div class="val">$225k+</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">Kyvio, Mailvio</div></div>
-      </div>
-      <div class="notes">Multiple $225k+ launches. Mailvio has 15k+ active users — massively relevant to CallFluent AI audience. Top reciprocal partner: he actively promotes others who promote him. Strong testimonials from Abhi Dwivedi about working with Neil. Also a JVZoo Top Honoree.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:neil@kvsocial.com">✉ neil@kvsocial.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/neil.napier.07" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="ai saas seo email hot">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a20,#15803d)">CG</div>
-      <div class="card-title">
-        <h3>Cyril Gupta <span class="priority p-hot">🔥 HOT</span></h3>
-        <div class="platform">JVZoo · Technoloader · India</div>
-      </div>
-      <span class="rank-badge s2">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI SaaS / SEO / Email</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:85%;background:linear-gradient(90deg,#38bdf8,#0284c7)"></div></div>
-        <span class="score-label" style="color:#38bdf8">85</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">Adstorm, Redpush</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$47</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Adstorm Apr 24</span>
-        <span class="launch-tag">Redpush May 21</span>
-      </div>
-      <div class="notes">High-quality products with strong tech credibility. Adstorm (Apr 24) and Redpush (May 21) — both in your promo window. Technoloader has a loyal buyer base that overlaps perfectly with your AI tools audience. India-based = great timezone for EU/Asia promos.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:cyril@technoloader.com">✉ cyril@technoloader.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/cyrilgupta.official" target="_blank">FB</a>
-      <a class="btn btn-secondary" href="https://www.cyrilgupta.com/" target="_blank">Site</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="content ai hot">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a1a,#b45309)">PC</div>
-      <div class="card-title">
-        <h3>Paul Counts <span class="priority p-hot">🔥 HOT</span></h3>
-        <div class="platform">JVZoo · Content / AI · USA</div>
-      </div>
-      <span class="rank-badge s2">Top 10%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📝 Content Marketing / AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:82%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">82</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">100% (lead gen)</div></div>
-        <div class="info-item"><div class="lbl">Co-launch</div><div class="val">John Thornhill</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$10 (100% aff)</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Content Repurposer Apr 28 (100% comm!)</span>
-        <span class="launch-tag">AI List Titan Apr 20</span>
-      </div>
-      <div class="notes">Content Repurposer at 100% commission = massive affiliate army actively mailing Apr 28. If you promote his AI List Titan (Apr 20), you're front of mind. John Thornhill co-launch partner means extra reach through one of IM's most respected names.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:paul@paulcounts.com">✉ paul@paulcounts.com</a>
-      <a class="btn btn-primary" href="https://paulcounts.com/jv" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/paulcountsmarketing" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo WarriorPlus" data-tags="im education ai hot">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1f1a2e,#7c3aed)">JT</div>
-      <div class="card-title">
-        <h3>John Thornhill <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo / WarriorPlus · IM Legend · UK</div>
-      </div>
-      <span class="rank-badge s2">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎓 IM Education / AI / Automation</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:80%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">80</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Career</div><div class="val">10+ years</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">100% (lead gen)</div></div>
-        <div class="info-item"><div class="lbl">Reputation</div><div class="val">Legendary</div></div>
-        <div class="info-item"><div class="lbl">Network</div><div class="val">Massive</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Content Repurposer Apr 28</span>
-      </div>
-      <div class="notes">Household name in IM. His endorsement carries enormous weight. Content Repurposer gives you a natural in. Even a casual promotion from Thornhill moves 4-figure units. Reach via johnthornhill.com/jv or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:john@johnthornhill.com">✉ john@johnthornhill.com</a>
-      <a class="btn btn-primary" href="https://johnthornhill.com/jv" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/johnthornhillonline" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo WarriorPlus" data-tags="video ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e2a1e,#166534)">BM</div>
-      <div class="card-title">
-        <h3>Ben Murray <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo / WarriorPlus · USA</div>
-      </div>
-      <span class="rank-badge s2">Top 10%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 AI Video / SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:78%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">78</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">6</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Co-launch</div><div class="val">Karthik Ramani</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$47</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">AICoaches2 May 5</span>
-        <span class="launch-tag">TokBuilder Aug 4</span>
-        <span class="launch-tag">EvilAI Aug 18</span>
-      </div>
-      <div class="notes">Frequent co-launch partner with Karthik Ramani. Approach via Karthik intro if you connect there first. Active in AI tools space — strong list overlap with CallFluent AI buyers.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:ben@benmurray.com">✉ ben@benmurray.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/benmurrayonline" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="WarriorPlus JVZoo" data-tags="traffic affiliate warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e1a3a,#6d28d9)">JA</div>
-      <div class="card-title">
-        <h3>Jono Armstrong <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">WarriorPlus / JVZoo · Australia</div>
-      </div>
-      <span class="rank-badge s2">Top 10%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🚦 Affiliate / Traffic</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:75%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">75</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">Traffic Magnets</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$37</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Traffic Magnets Apr 11</span>
-      </div>
-      <div class="notes">Traffic Magnets launches Apr 11 — 3 days before your launch. His audience is traffic-hungry marketers who want AI tools to help them convert. Perfect Claw Brand AI angle. Has a large, engaged affiliate community. JV page at jonoarmstrong.com/jv.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:jono@jonoarmstrong.com">✉ jono@jonoarmstrong.com</a>
-      <a class="btn btn-primary" href="https://jonoarmstrong.com/jv" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/jonoarmstrongonline" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="list building ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a1e,#be185d)">HF</div>
-      <div class="card-title">
-        <h3>Harris Fellman <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · USA</div>
-      </div>
-      <span class="rank-badge">Top 15%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📋 List Building / AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:70%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">70</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Co-launch</div><div class="val">Paul Counts</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$37</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">AI List Titan Apr 20</span>
-      </div>
-      <div class="notes">List-building focused audience = perfect fit for CallFluent AI (businesses that want to convert leads via phone). Co-launching with Paul Counts Apr 20. Contact via harris@harrisfellman.com.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:harris@harrisfellman.com">✉ harris@harrisfellman.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/harrisfellman" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="ai content warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a2a,#0891b2)">FA</div>
-      <div class="card-title">
-        <h3>Firas Alameh <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · Content / AI · Lebanon</div>
-      </div>
-      <span class="rank-badge">Top 15%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📝 Content / AI SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:68%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">68</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$47</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">ContentRyte, ClipsMateAix</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">ContentRyte May 11</span>
-        <span class="launch-tag">ClipsMateAix May 21</span>
-      </div>
-      <div class="notes">Two May launches back-to-back. Active AI content/video niche — overlapping audience. Contact via firas@firasalameh.com or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:firas@firasalameh.com">✉ firas@firasalameh.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/firasalameh" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="ai agentic warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a1a2e,#4f46e5)">RS</div>
-      <div class="card-title">
-        <h3>Rohit Shah <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · Emerging High-Ticket · India</div>
-      </div>
-      <span class="rank-badge">Rising</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI Agentic / Automation</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:65%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">65</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$67</div></div>
-        <div class="info-item"><div class="lbl">Angle</div><div class="val">AI Agents / Automation</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Project Atlas May 18</span>
-      </div>
-      <div class="notes">First-to-market AI Agents pitch (Project Atlas). Angle overlaps perfectly with CallFluent AI / Claw Brand AI positioning. Emerging high-ticket creator — his buyer base will love your AI phone agent angle.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/rohitshah.marketer" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="seo local warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e2a1e,#15803d)">VG</div>
-      <div class="card-title">
-        <h3>Vivek Gour <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · SEO / Local AI · India</div>
-      </div>
-      <span class="rank-badge">Top 20%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📍 SEO / Local AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:60%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">60</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$47</div></div>
-        <div class="info-item"><div class="lbl">Product</div><div class="val">GEO Optimizer</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">GEO Optimizer Apr 21</span>
-      </div>
-      <div class="notes">Local SEO AI — perfect audience overlap for CallFluent AI (local businesses using phone). GEO Optimizer Apr 21 = 7 days after your launch, good promo window.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/vivekgourmarketer" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo WarriorPlus" data-tags="video ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a10,#c2410c)">TG</div>
-      <div class="card-title">
-        <h3>Todd Gross <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo / WarriorPlus · Video / AI · USA</div>
-      </div>
-      <span class="rank-badge s2">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 Video Marketing / AI Spokesperson</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:72%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">72</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Reputation</div><div class="val">Legendary (TV meteorologist)</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Affiliate History</div><div class="val">JVZoo Top Honoree</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">April Launch Apr 20</span>
-      </div>
-      <div class="notes">Former NBC meteorologist turned IM legend. His endorsements carry massive credibility. April 20 launch = he's in active promo mode. Large, loyal list. Contact via toddgross.com/jv.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:todd@toddgross.com">✉ todd@toddgross.com</a>
-      <a class="btn btn-primary" href="https://toddgross.com/jv" target="_blank">JV Page →</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/toddgrossvideos" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="affiliate seo warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a2a1e,#ca8a04)">SB</div>
-      <div class="card-title">
-        <h3>Sam Bakker <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · New Zealand</div>
-      </div>
-      <span class="rank-badge s2">Top 10% Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📊 Affiliate / Training</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:68%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">68</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Aff Sales</div><div class="val">178,000+</div></div>
-        <div class="info-item"><div class="lbl">Vendor Sales</div><div class="val">63,500+</div></div>
-        <div class="info-item"><div class="lbl">On Platform</div><div class="val">Since 2012</div></div>
-        <div class="info-item"><div class="lbl">Last Active</div><div class="val">May 2025</div></div>
-      </div>
-      <div class="notes">One of JVZoo's top affiliate performers of all time (178k affiliate sales). JVZoo Academy founder. His list is proven buyers. Less active recently but still responds to well-crafted JV proposals. Contact via JVZoo DM or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/sambakker" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="affiliate review ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1e1e2a,#4338ca)">BR</div>
-      <div class="card-title">
-        <h3>Brett Rutecky <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · Brett Rutecky LLC · USA</div>
-      </div>
-      <span class="rank-badge s1">Top 1% Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">⭐ Software Reviews / AI Tools</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:74%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">74</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Aff Sales</div><div class="val">64,000+</div></div>
-        <div class="info-item"><div class="lbl">Vendor Sales</div><div class="val">82,500+</div></div>
-        <div class="info-item"><div class="lbl">JVZoo</div><div class="val">JVZoo Top Honoree</div></div>
-        <div class="info-item"><div class="lbl">Last Active</div><div class="val">Jan 2025</div></div>
-      </div>
-      <div class="notes">JVZoo officially featured as Top 1% affiliate. Software developer turned reviewer — his recommendations carry massive trust. AI Affiliate product (2026) = still active in the space. Contact via brett@brettrutecky.com or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:brett@brettrutecky.com">✉ brett@brettrutecky.com</a>
-      <a class="btn btn-secondary" href="https://www.facebook.com/brett.rutecky" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="affiliate email ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a20,#059669)">MFM</div>
-      <div class="card-title">
-        <h3>Mike From Maine <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · USA</div>
-      </div>
-      <span class="rank-badge s1">Top 1% Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI Affiliate / Training</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:73%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">73</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Aff Sales</div><div class="val">68,000+</div></div>
-        <div class="info-item"><div class="lbl">Vendor Sales</div><div class="val">20,000+</div></div>
-        <div class="info-item"><div class="lbl">JVZoo</div><div class="val">Top 1% Affiliate</div></div>
-        <div class="info-item"><div class="lbl">Last Active</div><div class="val">Jun 2025</div></div>
-      </div>
-      <div class="notes">68,000+ affiliate sales on JVZoo — legitimately one of the best email promoters in IM. "AI Affiliate" product (Feb 2026) shows he's still actively marketing. His list responds to AI tools. Contact via JVZoo profile or mikemcginnis@gmail.com (public profile).</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.jvzoo.com/affiliate/affiliateinfonew/index/401629" target="_blank">JVZoo Profile</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video saas warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a2a,#9333ea)">PP</div>
-      <div class="card-title">
-        <h3>Paul Ponna <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · AI Video / Avatars</div>
-      </div>
-      <span class="rank-badge s2">Top Vendor + Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 AI Video / Avatars / SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:70%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">70</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Products</div><div class="val">HumanPal, AIAvatars</div></div>
-        <div class="info-item"><div class="lbl">Platform</div><div class="val">JVZoo Top Vendor</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Niche</div><div class="val">AI Spokesperson Video</div></div>
-      </div>
-      <div class="notes">AI video avatar specialist with large buyer list. Overlaps with your audience (AI-powered business tools). Contact via paulponna.com or JVZoo profile. Listed in JVZoo's Top Vendors and Top Affiliates leaderboards.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/paulponnacom" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video ai cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a1a1a,#374151)">VZ</div>
-      <div class="card-title">
-        <h3>Viddyoze Team <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · UK</div>
-      </div>
-      <span class="rank-badge">#1 JVZoo Vendor 2017</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 Video Animation / SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:55%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">55</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Revenue</div><div class="val">$10M+ annual</div></div>
-        <div class="info-item"><div class="lbl">Customers</div><div class="val">300k+</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Status</div><div class="val">Evergreen product</div></div>
-      </div>
-      <div class="notes">Massive brand. Harder to get a reply due to size, but worth the shot — their affiliate list is enormous. Contact via affiliates@viddyoze.com. More corporate, may need an intro from a mutual connection (Abhi / Neil).</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-email" href="mailto:affiliates@viddyoze.com">✉ affiliates@viddyoze.com</a>
-      <a class="btn btn-secondary" href="https://viddyoze.com/affiliates" target="_blank">Affiliate Page</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="saas video cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a1a,#166534)">MC</div>
-      <div class="card-title">
-        <h3>Michael Cheney <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · Millionaire's Apprentice · UK</div>
-      </div>
-      <span class="rank-badge">Top 5% Vendor</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎓 IM / Coaching / AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:58%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">58</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3–4</div></div>
-        <div class="info-item"><div class="lbl">Reputation</div><div class="val">Long-standing IM legend</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Specialty</div><div class="val">High-ticket coaching</div></div>
-      </div>
-      <div class="notes">Long-standing JVZoo top vendor. "Millionaire's Apprentice" brand. Proven buyer list for AI & automation tools. Contact via michaelcheney.com or Facebook DM.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/michaelcheneyofficial" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video ai cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a1a2a,#1d4ed8)">AS</div>
-      <div class="card-title">
-        <h3>Ankur Shukla <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · India</div>
-      </div>
-      <span class="rank-badge">Top Vendor + Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI SaaS / WordPress</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:60%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">60</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Products</div><div class="val">WP plugins / AI tools</div></div>
-        <div class="info-item"><div class="lbl">Buyer Base</div><div class="val">100k+</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Niche</div><div class="val">WP / AI automation</div></div>
-      </div>
-      <div class="notes">WordPress plugin + AI tool specialist. Huge buyer database. Both vendor and affiliate top 5% on JVZoo. Contact via ankurshukla.com or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/ankur14vicky" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video saas cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a10,#b45309)">AD2</div>
-      <div class="card-title">
-        <h3>Andrew Darius <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · Explaindio LLC · USA</div>
-      </div>
-      <span class="rank-badge">Top Vendor + Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 Video / AI Explainers</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:62%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">62</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Products</div><div class="val">Explaindio, VideoApps</div></div>
-        <div class="info-item"><div class="lbl">Status</div><div class="val">JVZoo Top Vendor + Affiliate</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Niche</div><div class="val">Video animation / explainers</div></div>
-      </div>
-      <div class="notes">Explaindio is one of JVZoo's all-time bestsellers. Large, responsive buyer list. Listed in JVZoo's both Top Vendors and Top Affiliates. Contact via andrewdarius.com.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/andrewdariusreal" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="content ai cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a2a,#0f766e)">CD</div>
-      <div class="card-title">
-        <h3>Cindy Donovan <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · Wildfire Concepts · Australia</div>
-      </div>
-      <span class="rank-badge">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI / WP Plugins / List Building</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:62%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">62</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Award</div><div class="val">JVZoo Best Seller of All Time</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">InstaGenius + others</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Specialty</div><div class="val">Sales automation / AI</div></div>
-      </div>
-      <div class="notes">Awarded "best seller of all time" at JVZoo. InstaGenius + automation tools = massive proven buyer list. Female voice in a male-dominated space = unique influence. Contact via cindydonovan.com or LinkedIn.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.linkedin.com/in/cindybattye/" target="_blank">LinkedIn</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video ai cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1a1a,#9f1239)">TY</div>
-      <div class="card-title">
-        <h3>Tom Yevsikov <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · e-Business4us · Israel</div>
-      </div>
-      <span class="rank-badge">Top Vendor</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎬 Video / AI SaaS</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:58%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">58</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Status</div><div class="val">JVZoo Top Vendor</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4–5</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Specialty</div><div class="val">Video, leads, AI tools</div></div>
-      </div>
-      <div class="notes">e-Business4us INC. team. Consistent JVZoo top vendor across multiple product lines. Contact via tomyevsikov.com or Facebook. Good fit for AI tool cross-promotion.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/tom.yevsikov" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="software saas cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a1e2a,#1e40af)">OM</div>
-      <div class="card-title">
-        <h3>Omar Martin <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · My Unfair Advantage · USA</div>
-      </div>
-      <span class="rank-badge">Top 5%</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🎓 IM Training / List Building</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:56%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">56</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Products</div><div class="val">IM training, email lists</div></div>
-        <div class="info-item"><div class="lbl">Platform</div><div class="val">JVZoo Top Performer</div></div>
-        <div class="info-item"><div class="lbl">Specialty</div><div class="val">List-building courses</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-      </div>
-      <div class="notes">My Unfair Advantage brand. Long-standing IM trainer with responsive email list. Good for CallFluent AI (his audience wants business systems). Contact via omarmartin.com/jv.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/omarmartinonline" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="video software cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a1a,#15803d)">MB</div>
-      <div class="card-title">
-        <h3>Mario Brown <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · USA</div>
-      </div>
-      <span class="rank-badge">Top Vendor</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">📹 Video / Social Media AI</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:54%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">54</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Platform</div><div class="val">JVZoo Top Vendor</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Niche</div><div class="val">Video / social marketing</div></div>
-        <div class="info-item"><div class="lbl">Contact</div><div class="val">Facebook DM</div></div>
-      </div>
-      <div class="notes">Consistent JVZoo top vendor across multiple AI and video products. Contact via mario-brown.com or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/mario.brown.779" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="passive income warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a1e1a,#c2410c)">IP</div>
-      <div class="card-title">
-        <h3>Ike Paz <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">WarriorPlus · Passive Income · USA</div>
-      </div>
-      <span class="rank-badge">Rising</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">💰 Passive Income / Royalties</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:58%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">58</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">3</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Product</div><div class="val">Sansuu Royalty</div></div>
-        <div class="info-item"><div class="lbl">FE Price</div><div class="val">$37</div></div>
-      </div>
-      <div class="launches"><div class="lbl">2026 Launches</div>
-        <span class="launch-tag">Sansuu Royalty Apr 17</span>
-      </div>
-      <div class="notes">Passive income angle — frame Claw Brand AI as the tool that runs while you sleep. Apr 17 = 3 days after your launch, easy to build a reciprocal deal. Contact via WarriorPlus DM or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/ikepaz" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="affiliate ai warm">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#2a2a1a,#a16207)">VR</div>
-      <div class="card-title">
-        <h3>Venkata Ramana <span class="priority p-warm">⚡ WARM</span></h3>
-        <div class="platform">JVZoo · India</div>
-      </div>
-      <span class="rank-badge s2">Top 5% Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI Tools / Video / IM</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:65%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div>
-        <span class="score-label" style="color:#eab308">65</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Role</div><div class="val">Primarily affiliate</div></div>
-        <div class="info-item"><div class="lbl">Platform</div><div class="val">JVZoo Top 5% Aff</div></div>
-        <div class="info-item"><div class="lbl">Focus</div><div class="val">Consistent high EPC</div></div>
-        <div class="info-item"><div class="lbl">Listed</div><div class="val">JVZoo Top Affiliates 2017</div></div>
-      </div>
-      <div class="notes">Long-standing JVZoo top affiliate. Primarily an email promoter with a proven buyer list for AI and software tools. Contact via Facebook DM or JVZoo DM.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/svenkataramana07" target="_blank">FB</a>
-    </div>
-  </div>
-
-  <div class="card" data-platform="JVZoo" data-tags="software ai cold">
-    <div class="card-header">
-      <div class="avatar" style="background:linear-gradient(135deg,#1a2a1e,#065f46)">AP</div>
-      <div class="card-title">
-        <h3>Dr. Amit Pareek <span class="priority p-cold">· COLD</span></h3>
-        <div class="platform">JVZoo · India</div>
-      </div>
-      <span class="rank-badge">Top Vendor + Affiliate</span>
-    </div>
-    <div class="card-body">
-      <div class="niche-tag">🤖 AI SaaS / Marketing Tools</div>
-      <div class="score-row">
-        <div class="score-bar-wrap"><div class="score-bar" style="width:56%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div>
-        <span class="score-label" style="color:#f97316">56</span>
-      </div>
-      <div class="info-grid">
-        <div class="info-item"><div class="lbl">Status</div><div class="val">Top Vendor + Affiliate</div></div>
-        <div class="info-item"><div class="lbl">Products</div><div class="val">AI marketing tools</div></div>
-        <div class="info-item"><div class="lbl">Commission</div><div class="val">50%</div></div>
-        <div class="info-item"><div class="lbl">Launches/Year</div><div class="val">4</div></div>
-      </div>
-      <div class="notes">Both a strong vendor and affiliate in the AI marketing tools space. Audience is AI-hungry marketers. Contact via amitpareek.com or Facebook.</div>
-    </div>
-    <div class="card-footer">
-      <a class="btn btn-secondary" href="https://www.facebook.com/Dr.AmitPareek" target="_blank">FB</a>
-    </div>
-  </div>
-
 </div>
 
-<!-- OUTREACH GUIDE -->
-<div style="max-width:900px;margin:0 auto 40px;padding:0 24px">
-  <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px">
-    <h2 style="margin-bottom:16px;font-size:18px">⚡ Quick Outreach Playbook — Claw Brand AI Apr 14</h2>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
-      <div>
-        <h3 style="font-size:13px;color:var(--accent);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px">This Week (Do Now)</h3>
-        <ul style="font-size:13px;color:var(--muted);line-height:1.8;padding-left:16px">
-          <li>Contact <strong style="color:var(--text)">Joshua Zamora</strong> — SerpSling launches Apr 7, he needs mailing support NOW</li>
-          <li>Email <strong style="color:var(--text)">Karthik Ramani</strong> — AI AutoBots Pro Apr 16, perfect reciprocal window</li>
-          <li>DM <strong style="color:var(--text)">Jono Armstrong</strong> — Traffic Magnets Apr 11, 3 days before your launch</li>
-          <li>Email <strong style="color:var(--text)">Paul Counts</strong> — AI List Titan Apr 20, promote theirs to get on their list</li>
+<!-- ═══════════════ TIER 1 ═══════════════ -->
+<div class="section-label"><h2>🔥 Tier 1 — Elite (Score 90+)</h2></div>
+
+<div class="card" data-tags="hot ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0c2a4a,#0ea5e9)">AD</div>
+    <div class="card-name"><h3>Abhi Dwivedi</h3><div class="sub">JVZoo · ReelApps · Dubai, UAE</div></div>
+    <span class="rank-badge rb-gold">#1 JVZoo Seller</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Video / SaaS</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:95%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div><span class="score-num" style="color:#22c55e">95</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Affiliate Sales</div><div class="v">100k+</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">8–10</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$67</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag">AnimationReel May 26</span><span class="ltag">AIBizBuilder Jun 30</span><span class="ltag">SalesReel Sep 29</span><span class="ltag">AIAgentic Oct 27</span><span class="ltag">CursorReel Nov 24</span><span class="ltag">AISites Dec 29</span>
+    </div>
+    <div class="note">JVZoo's self-declared #1 software seller. 8-figure earner. Strong reciprocal promo culture — every top affiliate calls him "gold standard." Your best long-term JV relationship. Hit AnimationReel May 26 to lock in loyalty for future launches.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:abhi@reelapps.io">✉ abhi@reelapps.io</a>
+    <a class="btn btn-jv" href="https://www.abhidwivedi.com/" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/imabhidwivedi/" target="_blank">FB</a>
+    <a class="btn btn-ig" href="https://www.instagram.com/abhi.dw/" target="_blank">IG</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo wp email" data-platform="JVZoo WarriorPlus">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a2a1a,#16a34a)">KR</div>
+    <div class="card-name"><h3>Karthik Ramani</h3><div class="sub">JVZoo / WarriorPlus · Jargonhandlers · India</div></div>
+    <span class="rank-badge rb-gold">Top 1% JVZoo</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI SaaS / Video / Marketing</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:93%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div><span class="score-num" style="color:#22c55e">93</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Affiliate Sales</div><div class="v">80k+</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">10–12</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$37–47</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">AI AutoBots Pro Apr 16 ← 2 days after you</span><span class="ltag">Massfluence 2.0 May 19</span><span class="ltag">Marketpresso AI Jul 21</span><span class="ltag">Flexi Viral Sep 23</span><span class="ltag">Prompt Engine Pro Oct 21</span><span class="ltag">Adpreso AI Dec 23</span>
+    </div>
+    <div class="note">Most prolific launcher on JVZoo/WP. AI AutoBots Pro launches Apr 16 — 2 days after yours. Perfect reciprocal window. Often co-launches with Ben Murray. Massive, constantly active affiliate list.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:support@jargonhandlers.com">✉ support@jargonhandlers.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/karthik.ssnce" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot seo traffic ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#150d3a,#7c3aed)">JZ</div>
+    <div class="card-name"><h3>Joshua Zamora</h3><div class="sub">JVZoo · Synnd.com · USA</div></div>
+    <span class="rank-badge rb-gold">Top 1% JVZoo</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🔍 SEO / Traffic / AI</span><span class="priority-tag hot">🔥 HOT NOW</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:92%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div><span class="score-num" style="color:#22c55e">92</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Affiliate Sales</div><div class="v">90k+</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">6</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$35–47</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">SerpSling AI Apr 7 ← MAIL HIM TODAY</span><span class="ltag">2nd Launch Apr 22</span><span class="ltag">3rd Jun 14</span><span class="ltag">5th Sep 10</span><span class="ltag">6th Nov 12</span><span class="ltag">Final Dec 10</span>
+    </div>
+    <div class="note">SerpSling AI launches Apr 7 — he's in ACTIVE JV recruitment mode RIGHT NOW. If you promote Apr 7, you're first in line for Apr 14. Launches like clockwork every 6 weeks. JV page: go.serpsling.com/jv</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:support@synnd.com">✉ support@synnd.com</a>
+    <a class="btn btn-jv" href="https://go.serpsling.com/jv/" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/joshuazamoraonline" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1e3a,#0284c7)">NN</div>
+    <div class="card-name"><h3>Neil Napier</h3><div class="sub">JVZoo · Kyvio / Mailvio · Finland</div></div>
+    <span class="rank-badge rb-blue">Top 5%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📧 Email Marketing / AI SaaS</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:88%;background:linear-gradient(90deg,#38bdf8,#0284c7)"></div></div><span class="score-num" style="color:#38bdf8">88</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Best Launch</div><div class="v">$225k+</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">Kyvio, Mailvio</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Network</div><div class="v">Top reciprocal partner</div></div>
+    </div>
+    <div class="note">Multiple $225k+ launches. Mailvio/Kyvio users = exact audience for CallFluent AI. Actively promotes others who promote him. Listed by Abhi Dwivedi as a top JV partner. JVZoo Top Honoree.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:neil@kvsocial.com">✉ neil@kvsocial.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/neil.napier.07" target="_blank">FB</a>
+  </div>
+</div>
+
+<!-- ═══════════════ TIER 2 ═══════════════ -->
+<div class="section-label"><h2>⚡ Tier 2 — Hot Targets (Score 70–89)</h2></div>
+
+<div class="card" data-tags="hot ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a2a14,#15803d)">CG</div>
+    <div class="card-name"><h3>Cyril Gupta</h3><div class="sub">JVZoo · Technoloader · India</div></div>
+    <span class="rank-badge rb-blue">Top 5%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI SaaS / SEO / Email</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:85%;background:linear-gradient(90deg,#38bdf8,#0284c7)"></div></div><span class="score-num" style="color:#38bdf8">85</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$47</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">Adstorm, Redpush</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">Adstorm Apr 24</span><span class="ltag">Redpush May 21</span>
+    </div>
+    <div class="note">High-quality products, strong tech credibility. Adstorm Apr 24 and Redpush May 21 — both in your promo window. Loyal buyer base overlaps with AI tools audience.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:cyril@technoloader.com">✉ cyril@technoloader.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/cyrilgupta.official" target="_blank">FB</a>
+    <a class="btn btn-site" href="https://www.cyrilgupta.com/" target="_blank">Site</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#2a1408,#b45309)">PC</div>
+    <div class="card-name"><h3>Paul Counts</h3><div class="sub">JVZoo · Content / AI · USA</div></div>
+    <span class="rank-badge rb-blue">Top 10%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📝 Content Marketing / AI</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:82%;background:linear-gradient(90deg,#38bdf8,#0284c7)"></div></div><span class="score-num" style="color:#38bdf8">82</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Co-launch</div><div class="v">John Thornhill</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">100% (lead gen)</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$10 (100% aff)</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">AI List Titan Apr 20</span><span class="ltag">Content Repurposer Apr 28 (100%!)</span>
+    </div>
+    <div class="note">Content Repurposer at 100% commission = enormous affiliate army mailing Apr 28. Co-launching with John Thornhill. Promote his AI List Titan to get front-of-mind.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:paul@paulcounts.com">✉ paul@paulcounts.com</a>
+    <a class="btn btn-jv" href="https://paulcounts.com/jv" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/paulcountsmarketing" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo wp email" data-platform="JVZoo WarriorPlus">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#15132e,#7c3aed)">JT</div>
+    <div class="card-name"><h3>John Thornhill</h3><div class="sub">JVZoo / WarriorPlus · IM Legend · UK</div></div>
+    <span class="rank-badge rb-blue">Top 5%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎓 IM Education / AI / Automation</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:80%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">80</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Career</div><div class="v">12+ years on JVZoo</div></div>
+      <div class="sm"><div class="l">Reputation</div><div class="v">Legendary / Trusted</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">100% (lead gen)</div></div>
+      <div class="sm"><div class="l">Network</div><div class="v">Massive affiliate army</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">Content Repurposer Apr 28</span>
+    </div>
+    <div class="note">Household name in IM. His endorsement carries enormous weight. Listed in JVZoo Top Affiliates 2017. Even a lukewarm promotion from Thornhill moves 4-figure units. Reach via johnthornhill.com/jv.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:john@johnthornhill.com">✉ john@johnthornhill.com</a>
+    <a class="btn btn-jv" href="https://johnthornhill.com/jv" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/johnthornhillonline" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai wp jvzoo email" data-platform="WarriorPlus JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#15241e,#065f46)">JA</div>
+    <div class="card-name"><h3>Jono Armstrong</h3><div class="sub">WarriorPlus / JVZoo · Australia</div></div>
+    <span class="rank-badge rb-blue">Top 10%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🚦 Affiliate / Traffic</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:78%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">78</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$37</div></div>
+      <div class="sm"><div class="l">Product</div><div class="v">Traffic Magnets</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">Traffic Magnets Apr 11</span>
+    </div>
+    <div class="note">Traffic Magnets launches Apr 11 — 3 days before yours. His audience is traffic-hungry marketers who want AI tools. Large, engaged affiliate community. JV page: jonoarmstrong.com/jv</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:jono@jonoarmstrong.com">✉ jono@jonoarmstrong.com</a>
+    <a class="btn btn-jv" href="https://jonoarmstrong.com/jv" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/jonoarmstrongonline" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot video ai jvzoo wp email" data-platform="JVZoo WarriorPlus">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1408,#c2410c)">TG</div>
+    <div class="card-name"><h3>Todd Gross</h3><div class="sub">JVZoo / WarriorPlus · TV Meteorologist turned IM · USA</div></div>
+    <span class="rank-badge rb-gold">JVZoo Top Honoree</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 Video / AI Spokesperson</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:76%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">76</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Reputation</div><div class="v">NBC meteorologist → IM legend</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">3</div></div>
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">#1 Top Affiliate 2017</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">April Launch Apr 20</span>
+    </div>
+    <div class="note">One of JVZoo's all-time top affiliates (literally #1 in 2017 leaderboard). Large, loyal list. Credibility is off the charts. April 20 launch = he's actively mailing. Contact: toddgross.com/jv</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:todd@toddgross.com">✉ todd@toddgross.com</a>
+    <a class="btn btn-jv" href="https://toddgross.com/jv" target="_blank">JV Page →</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/toddwx" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo wp email" data-platform="JVZoo WarriorPlus">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1a08,#ca8a04)">BM</div>
+    <div class="card-name"><h3>Ben Murray</h3><div class="sub">JVZoo / WarriorPlus · USA</div></div>
+    <span class="rank-badge rb-blue">Top 10%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 AI Video / SaaS</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:75%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">75</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">6</div></div>
+      <div class="sm"><div class="l">Co-launch</div><div class="v">Karthik Ramani</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top Vendor + Affiliate</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag">AICoaches2 May 5</span><span class="ltag">TokBuilder Aug 4</span><span class="ltag">EvilAI Aug 18</span>
+    </div>
+    <div class="note">Karthik Ramani's regular co-launch partner. Approach via Karthik intro if you connect there first. Active AI tools niche with large buyer list. Listed in JVZoo Top Affiliates multiple times.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:ben@benmurray.com">✉ ben@benmurray.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/ben.murray.169" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot affiliate ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1e08,#4d7c0f)">SA</div>
+    <div class="card-name"><h3>Sorin Asaftei</h3><div class="sub">JVZoo · Romania · eCommerce / IM</div></div>
+    <span class="rank-badge rb-gold">#1 JVZoo Affiliate 2017–18</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📊 eCommerce / IM / Software</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:78%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">78</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">#1 Top Affiliate multiple years</div></div>
+      <div class="sm"><div class="l">Origin</div><div class="v">Romania (same as you!)</div></div>
+      <div class="sm"><div class="l">JVZoo Quote</div><div class="v">"Amazing affiliate, top 10 every leaderboard"</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+    </div>
+    <div class="note">Literally JVZoo's #1 affiliate in their official 2017–18 leaderboards. Romanian — natural cultural connection with you. Now focusing more on eCommerce but still has a massive, responsive list. Facebook is primary contact channel.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/asaftei.sorin" target="_blank">FB (Primary Contact)</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot affiliate jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1e2a,#155e75)">BR</div>
+    <div class="card-name"><h3>Brett Rutecky</h3><div class="sub">JVZoo · Brett Rutecky LLC · USA</div></div>
+    <span class="rank-badge rb-gold">Top 1% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">⭐ Software Reviews / AI Tools</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:74%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">74</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Aff Sales</div><div class="v">64,000+</div></div>
+      <div class="sm"><div class="l">Vendor Sales</div><div class="v">82,500+</div></div>
+      <div class="sm"><div class="l">JVZoo Featured</div><div class="v">Homepage honoree</div></div>
+      <div class="sm"><div class="l">Last Active</div><div class="v">Jan 2025</div></div>
+    </div>
+    <div class="note">Officially featured by JVZoo on their homepage as Top 1% affiliate. Software reviewer — his recommendations carry massive trust. "AI Affiliate" product launched 2026. Contact: brett@brettrutecky.com</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:brett@brettrutecky.com">✉ brett@brettrutecky.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/brett.rutecky" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot affiliate ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a2014,#065f46)">MFM</div>
+    <div class="card-name"><h3>Mike From Maine</h3><div class="sub">JVZoo · Michael R. Thomas · USA</div></div>
+    <span class="rank-badge rb-gold">Top 1% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Affiliate / Training</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:73%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">73</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Aff Sales</div><div class="v">68,000+</div></div>
+      <div class="sm"><div class="l">Vendor Sales</div><div class="v">20,000+</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top 1% Affiliate</div></div>
+      <div class="sm"><div class="l">Last Active</div><div class="v">Jun 2025</div></div>
+    </div>
+    <div class="note">68k+ affiliate sales. One of the best email promoters in IM. Listed in JVZoo's official Top Affiliates (as "Michael R. Thomas"). "AI Affiliate" product 2026 = still active in the space. Contact via JVZoo DM.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-site" href="https://www.jvzoo.com/affiliate/affiliateinfonew/index/401629" target="_blank">JVZoo Profile</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/michaelrthomas" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#2a1428,#9d174d)">IN</div>
+    <div class="card-name"><h3>Ifiok Nkem</h3><div class="sub">JVZoo · MarketingBlocks AI · Nigeria/UK</div></div>
+    <span class="rank-badge rb-purple">Forbes Council</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Marketing / SaaS</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:78%;background:linear-gradient(90deg,#a78bfa,#7c3aed)"></div></div><span class="score-num" style="color:var(--purple)">78</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Product</div><div class="v">MarketingBlocks AI</div></div>
+      <div class="sm"><div class="l">Revenue</div><div class="v">$10M+ · 70k+ users</div></div>
+      <div class="sm"><div class="l">JV Contact</div><div class="v">marketingblocks.ai/partners</div></div>
+      <div class="sm"><div class="l">IG Followers</div><div class="v">32k</div></div>
+    </div>
+    <div class="note">Medical doctor turned AI entrepreneur. MarketingBlocks is one of JVZoo's biggest AI tool launches ever. 4x SaaS founder, Forbes Business Council. Strong AI evangelist angle. Co-launched with Mario Brown (SociCake, Jan 2019 — same month as your Mapify360 feature). Skype: ifioknkem</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-jv" href="https://marketingblocks.ai/partners/" target="_blank">JV Page →</a>
+    <a class="btn btn-ig" href="https://www.instagram.com/ifioknkem/" target="_blank">IG</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/ifioknkem" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot affiliate jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1408,#92400e)">SB</div>
+    <div class="card-name"><h3>Sam Bakker</h3><div class="sub">JVZoo · BRI LTD · New Zealand</div></div>
+    <span class="rank-badge rb-blue">Top 10% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📊 Affiliate / Training</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:72%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">72</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Aff Sales</div><div class="v">178,000+</div></div>
+      <div class="sm"><div class="l">Vendor Sales</div><div class="v">63,500+</div></div>
+      <div class="sm"><div class="l">On JVZoo</div><div class="v">Since 2012</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">JVZoo Academy</div></div>
+    </div>
+    <div class="note">178k+ affiliate sales — one of JVZoo's highest earners. JVZoo Academy founder. List = proven buyers. Less active recently but still responds to well-crafted JV proposals. Contact via Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/sambakker" target="_blank">FB (Primary)</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot affiliate ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#14200a,#3f6212)">VR</div>
+    <div class="card-name"><h3>Venkata Ramana</h3><div class="sub">JVZoo · India</div></div>
+    <span class="rank-badge rb-blue">Top 5% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Tools / Video / IM</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:70%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">70</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Role</div><div class="v">Primarily super affiliate</div></div>
+      <div class="sm"><div class="l">JVZoo Status</div><div class="v">Top 5% Affiliate</div></div>
+      <div class="sm"><div class="l">Listed</div><div class="v">JVZoo Top Affiliates 2017–19</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Consistent high EPC email</div></div>
+    </div>
+    <div class="note">Long-standing JVZoo top affiliate across multiple years. Proven email promoter for AI and software. Contact via Facebook DM.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/svenkataramana07" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm affiliate ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1828,#1e3a5f)">MC</div>
+    <div class="card-name"><h3>Martin Crumlish</h3><div class="sub">JVZoo · OneSoci · UK/Ireland</div></div>
+    <span class="rank-badge rb-blue">Top 5% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📱 Social Media / AI Tools</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:70%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">70</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top 5% Affiliate multiple years</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">OneSoci (co-launch Mark Laxton)</div></div>
+      <div class="sm"><div class="l">Testimonial</div><div class="v">Given by Abhi Dwivedi</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+    </div>
+    <div class="note">Abhi Dwivedi specifically named Martin Crumlish as a top JV partner ("smooth, reliable, always top 10"). High trust signal. Social media marketing products = overlapping audience. Facebook is primary channel.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/martin.crumlish" target="_blank">FB (Primary)</a>
+  </div>
+</div>
+
+<div class="card" data-tags="hot list ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#2a0814,#9f1239)">HF</div>
+    <div class="card-name"><h3>Harris Fellman</h3><div class="sub">JVZoo · USA</div></div>
+    <span class="rank-badge rb-gray">Top 15%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📋 List Building / AI</span><span class="priority-tag hot">🔥 HOT</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:70%;background:linear-gradient(90deg,#eab308,#d97706)"></div></div><span class="score-num" style="color:#eab308">70</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">3</div></div>
+      <div class="sm"><div class="l">Co-launch</div><div class="v">Paul Counts</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$37</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">AI List Titan Apr 20</span>
+    </div>
+    <div class="note">List-building audience = perfect for CallFluent AI (converting leads via phone). Co-launching with Paul Counts Apr 20. Contact: harris@harrisfellman.com</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:harris@harrisfellman.com">✉ harris@harrisfellman.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/harrisfellman" target="_blank">FB</a>
+  </div>
+</div>
+
+<!-- ═══════════════ TIER 3 ═══════════════ -->
+<div class="section-label"><h2>🌡 Tier 3 — Strong Reach (Score 55–69)</h2></div>
+
+<div class="card" data-tags="warm video ai jvzoo wp email" data-platform="JVZoo WarriorPlus">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a180a,#a16207)">PP</div>
+    <div class="card-name"><h3>Paul Ponna</h3><div class="sub">JVZoo · AI Video / Avatars</div></div>
+    <span class="rank-badge rb-gold">Top Vendor + Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 AI Video / Avatars</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:68%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">68</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">HumanPal, AIAvatars</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top Vendor + Top Affiliate</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Niche</div><div class="v">AI Spokesperson Video</div></div>
+    </div>
+    <div class="note">AI video avatar specialist. Both Top Vendor and Top Affiliate on JVZoo. Large buyer list that overlaps with AI tools. Contact via paulponna.com or JVZoo profile.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/paulponnacom" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1024,#6d28d9)">FA</div>
+    <div class="card-name"><h3>Firas Alameh</h3><div class="sub">JVZoo · Content / AI</div></div>
+    <span class="rank-badge rb-gray">Top 15%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📝 Content / AI SaaS</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:66%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">66</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">ContentRyte, ClipsMateAix</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$47</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag">ContentRyte May 11</span><span class="ltag">ClipsMateAix May 21</span>
+    </div>
+    <div class="note">Two May launches back to back. Active AI content/video niche. Contact: firas@firasalameh.com</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:firas@firasalameh.com">✉ firas@firasalameh.com</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/firasalameh" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1828,#4f46e5)">RS</div>
+    <div class="card-name"><h3>Rohit Shah</h3><div class="sub">JVZoo · Agentic AI · India</div></div>
+    <span class="rank-badge rb-purple">Rising Star</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Agentic / Automation</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:65%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">65</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Product</div><div class="v">Project Atlas</div></div>
+      <div class="sm"><div class="l">Angle</div><div class="v">First-to-market AI Agents</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$67</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag">Project Atlas May 18</span>
+    </div>
+    <div class="note">AI agents pitch overlaps with CallFluent AI positioning. Emerging high-ticket creator. May 18 launch.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/rohitshah.marketer" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1e0e,#166534)">VG</div>
+    <div class="card-name"><h3>Vivek Gour</h3><div class="sub">JVZoo · SEO / Local AI · India</div></div>
+    <span class="rank-badge rb-gray">Top 20%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📍 SEO / Local AI</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:62%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">62</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Product</div><div class="v">GEO Optimizer</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$47</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">3</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">GEO Optimizer Apr 21</span>
+    </div>
+    <div class="note">Local SEO AI audience = perfect overlap for CallFluent AI (local businesses using phone). GEO Optimizer Apr 21 = 7 days after your launch.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/vivekgourmarketer" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1014,#be185d)">IP</div>
+    <div class="card-name"><h3>Ike Paz</h3><div class="sub">WarriorPlus · Passive Income · USA</div></div>
+    <span class="rank-badge rb-gray">Rising</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">💰 Passive Income / Royalties</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:60%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">60</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Product</div><div class="v">Sansuu Royalty</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">FE Price</div><div class="v">$37</div></div>
+      <div class="sm"><div class="l">Platform</div><div class="v">WarriorPlus</div></div>
+    </div>
+    <div class="launches"><div class="launches-lbl">2026 Launches</div>
+      <span class="ltag urgent">Sansuu Royalty Apr 17</span>
+    </div>
+    <div class="note">Passive income angle — frame Claw Brand AI as running while you sleep. Apr 17 = 3 days after your launch, easy reciprocal deal to build.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/ikepaz" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm video ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#2a1428,#9d174d)">CD</div>
+    <div class="card-name"><h3>Cindy Donovan</h3><div class="sub">JVZoo · Wildfire Concepts · Australia</div></div>
+    <span class="rank-badge rb-gold">JVZoo All-Time Best Seller</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI / WP Plugins / Automation</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:64%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">64</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Award</div><div class="v">JVZoo Best Seller All Time</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">InstaGenius + others</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Sales automation / AI</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">LinkedIn</div></div>
+    </div>
+    <div class="note">Awarded "best seller of all time" at JVZoo. AI + automation tools. Female voice in a male-dominated space = unique influence. Proven buyer list for automation products.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-site" href="https://www.linkedin.com/in/cindybattye/" target="_blank">LinkedIn</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/cindydonovanonline" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1808,#b45309)">AS</div>
+    <div class="card-name"><h3>Ankur Shukla</h3><div class="sub">JVZoo · India</div></div>
+    <span class="rank-badge rb-gold">Top Vendor + Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI SaaS / WordPress</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:62%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">62</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">WP plugins + AI tools</div></div>
+      <div class="sm"><div class="l">Buyer Base</div><div class="v">100k+</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top 5% Vendor + Affiliate</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="note">WordPress plugin + AI tool specialist. Huge buyer database. Listed in JVZoo Top Vendors AND Top Affiliates. Contact via ankurshukla.com or Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/ankur14vicky" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1408,#a16207)">AD2</div>
+    <div class="card-name"><h3>Andrew Darius</h3><div class="sub">JVZoo · Explaindio LLC · USA</div></div>
+    <span class="rank-badge rb-gold">Top Vendor + Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 Video / AI Explainers</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:62%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">62</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">Explaindio, VideoApps</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top Vendor + Top Affiliate</div></div>
+      <div class="sm"><div class="l">Best Seller</div><div class="v">Explaindio — all-time top</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="note">Explaindio is one of JVZoo's all-time bestsellers. Listed in both Top Vendors and Top Affiliates. Large responsive buyer list for video/AI tools. Contact via andrewdarius.com.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/andrewdariusreal" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#180a1e,#7c3aed)">LM</div>
+    <div class="card-name"><h3>Luke Maguire</h3><div class="sub">JVZoo · Social / AI SaaS · Australia</div></div>
+    <span class="rank-badge rb-gold">JVZoo Top Vendor 2019</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📱 Social Media / AI</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:65%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">65</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">Storymate, ProfileMate, AdvertSuite, CryptoSuite</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Dominated Top Vendors 2018–19</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4</div></div>
+    </div>
+    <div class="note">Dominated JVZoo Top Vendors list in 2018–2019 with multiple consecutive #1 launches (Storymate, ProfileMate, AdvertSuite). Massive buyer list across social media tools. Strong fit for AI tool cross-promotion.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/lukemaguire89" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1e08,#854d0e)">JO</div>
+    <div class="card-name"><h3>Jamie Ohler</h3><div class="sub">JVZoo · Dropmock / Interactr · USA</div></div>
+    <span class="rank-badge rb-gold">JVZoo Top Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 Interactive Video / AI</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:63%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">63</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">Dropmock, Interactr</div></div>
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">Top Affiliate + Super October</div></div>
+      <div class="sm"><div class="l">Co-launch</div><div class="v">Ryan Phillips</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="note">Listed in JVZoo's Super October leaderboard and Top Affiliates multiple years. Interactive video niche = strong fit for AI video tools. Contact via Facebook DM.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/jamieohler" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1e14,#065f46)">GK</div>
+    <div class="card-name"><h3>Glynn Kosky</h3><div class="sub">JVZoo / WarriorPlus · UK</div></div>
+    <span class="rank-badge rb-blue">Top 15%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI Tools / Passive Income</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:60%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">60</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">Top 15% affiliate + vendor</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4–5</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Niche</div><div class="v">AI passive income tools</div></div>
+    </div>
+    <div class="note">Consistent AI tools launcher on both JVZoo and WarriorPlus. Passive income angle fits Claw Brand AI perfectly. Contact via Facebook DM or JVNotifyPro.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/glynn.kosky" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm affiliate email jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a2a08,#3f6212)">IK</div>
+    <div class="card-name"><h3>Igor Kheifets</h3><div class="sub">JVZoo · Email Marketing · Canada</div></div>
+    <span class="rank-badge rb-blue">Top 5% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📧 Solo Ads / Email Marketing</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:64%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">64</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">Top 5% Affiliate 2018–19</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">Elite Affiliate Pro</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Solo ads / paid email traffic</div></div>
+      <div class="sm"><div class="l">Audience</div><div class="v">Email marketers</div></div>
+    </div>
+    <div class="note">Solo ad and email marketing specialist with a proven buyer list. Elite Affiliate Pro (ClickBank/JVZoo). Audience = email marketers who want AI to boost conversions. Contact via igorkheifets.com</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-site" href="https://igorkheifets.com" target="_blank">Site</a>
+    <a class="btn btn-fb" href="https://www.facebook.com/igorkheifets" target="_blank">FB</a>
+  </div>
+</div>
+
+<!-- ═══════════════ TIER 4 ═══════════════ -->
+<div class="section-label"><h2>📋 Tier 4 — Solid Reach (Score 45–54)</h2></div>
+
+<div class="card" data-tags="cold video ai jvzoo email" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#181820,#1d4ed8)">VZ</div>
+    <div class="card-name"><h3>Viddyoze Team</h3><div class="sub">JVZoo · UK · Video Animation</div></div>
+    <span class="rank-badge rb-gold">#1 JVZoo Vendor 2017</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 Video Animation / SaaS</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:54%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">54</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Revenue</div><div class="v">$10M+ annual</div></div>
+      <div class="sm"><div class="l">Customers</div><div class="v">300k+</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Status</div><div class="v">More corporate now</div></div>
+    </div>
+    <div class="note">Massive brand. Harder to get a reply due to size. Worth the shot — their affiliate list is enormous. Contact via affiliates@viddyoze.com. Best approach: intro from Abhi or Neil first.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-email" href="mailto:affiliates@viddyoze.com">✉ affiliates@viddyoze.com</a>
+    <a class="btn btn-site" href="https://viddyoze.com/affiliates" target="_blank">Affiliate Page</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold im jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0e1e14,#166534)">MCh</div>
+    <div class="card-name"><h3>Michael Cheney</h3><div class="sub">JVZoo · Millionaire's Apprentice · UK</div></div>
+    <span class="rank-badge rb-blue">Top 5% Vendor</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎓 IM / Coaching / AI</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:56%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">56</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Products</div><div class="v">Millionaire's Apprentice</div></div>
+      <div class="sm"><div class="l">Reputation</div><div class="v">Long-standing IM legend</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">High-ticket coaching</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="note">Long-standing JVZoo top vendor. Proven buyer list for AI & automation tools. Contact via michaelcheney.com or Facebook DM.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/michaelcheneyofficial" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1418,#9f1239)">TY</div>
+    <div class="card-name"><h3>Tom Yevsikov</h3><div class="sub">JVZoo · e-Business4us · Israel</div></div>
+    <span class="rank-badge rb-blue">Top Vendor</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎬 Video / AI SaaS</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:54%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">54</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo Status</div><div class="v">Top Vendor</div></div>
+      <div class="sm"><div class="l">Launches/Year</div><div class="v">4–5</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Video, leads, AI</div></div>
+    </div>
+    <div class="note">e-Business4us INC. team. Consistent JVZoo top vendor. Good fit for AI tool cross-promotion. Contact via Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/tom.yevsikov" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold affiliate jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1820,#1e40af)">RF</div>
+    <div class="card-name"><h3>Richard Fairbairn</h3><div class="sub">JVZoo · UK</div></div>
+    <span class="rank-badge rb-gold">Top 5% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📊 IM / Software / Video</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:52%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">52</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">Top 5% Affiliate 2017–18</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Email promotion</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+      <div class="sm"><div class="l">Platform</div><div class="v">JVZoo</div></div>
+    </div>
+    <div class="note">Listed in JVZoo's official Top Affiliates 2017–18. Proven email promoter. Contact via Facebook DM.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/richard.fairbairn1" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#141818,#0f766e)">OM</div>
+    <div class="card-name"><h3>Omar Martin</h3><div class="sub">JVZoo · My Unfair Advantage · USA</div></div>
+    <span class="rank-badge rb-blue">Top 5%</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🎓 IM Training / List Building</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:52%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">52</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Brand</div><div class="v">My Unfair Advantage</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">IM training / list building</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">omarmartin.com/jv</div></div>
+    </div>
+    <div class="note">Long-standing IM trainer. Responsive email list for business system tools. Good for CallFluent AI angle. Contact via omarmartin.com/jv.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/omarmartinonline" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1e14,#065f46)">MB</div>
+    <div class="card-name"><h3>Mario Brown</h3><div class="sub">JVZoo · Social / Video AI · USA</div></div>
+    <span class="rank-badge rb-blue">Top Vendor</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📹 Video / Social Media AI</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:52%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">52</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Co-launches</div><div class="v">Ifiok Nkem (SociCake, AgencyBlitz)</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top Vendor multiple years</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+    </div>
+    <div class="note">Consistent JVZoo top vendor. Co-launched SociCake with Ifiok Nkem (Jan 2019 — same month your Mapify360 was featured). Natural connection point if you approach via Ifiok.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/mario.brown.779" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="warm affiliate jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e1808,#78350f)">IB</div>
+    <div class="card-name"><h3>Igor Burban</h3><div class="sub">JVZoo · Software / AI · Ukraine</div></div>
+    <span class="rank-badge rb-blue">Top 5% Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🔧 Software / AI Tools</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:60%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><span class="score-num" style="color:#f97316">60</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo History</div><div class="v">Top 5% Affiliate multiple years</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">Software tools</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Email + social promotion</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+    </div>
+    <div class="note">Consistently listed in JVZoo Top Affiliates across multiple years (2017–2019). Strong software tool promoter with responsive list. Listed in Super October leaderboard. Contact via Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/IgorBurbanSoftware" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold affiliate jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1e0e14,#9f1239)">AP</div>
+    <div class="card-name"><h3>Dr. Amit Pareek</h3><div class="sub">JVZoo · India</div></div>
+    <span class="rank-badge rb-gold">Top Vendor + Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🤖 AI SaaS / Marketing</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:54%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">54</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo Status</div><div class="v">Both Top Vendor + Affiliate</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">AI marketing tools</div></div>
+      <div class="sm"><div class="l">Listed</div><div class="v">JVZoo Top Performers 2017–19</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+    </div>
+    <div class="note">Both strong vendor and affiliate in AI marketing tools space. Audience is AI-hungry marketers. Contact via amitpareek.com or Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/Dr.AmitPareek" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold affiliate jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#1a1a10,#3f6212)">SD</div>
+    <div class="card-name"><h3>Sean Donahoe</h3><div class="sub">JVZoo · TradeAlgo / IM · USA</div></div>
+    <span class="rank-badge rb-gold">Top Vendor + Affiliate</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">💹 Trading / IM / AI</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:52%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">52</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top Vendor + Top Affiliate</div></div>
+      <div class="sm"><div class="l">Niche</div><div class="v">Trading + IM software</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">Facebook DM</div></div>
+    </div>
+    <div class="note">Listed in JVZoo's Top Vendors and Top Affiliates 2017. Trading + IM combined audience. Lower overlap with your AI tools niche but still worth a cold outreach.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/SeanDonahoe365" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#18100e,#c2410c)">WB</div>
+    <div class="card-name"><h3>Walter Bayliss</h3><div class="sub">JVZoo · WPSyndicator · Australia</div></div>
+    <span class="rank-badge rb-blue">Top 5% Vendor</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">🔧 WP Plugins / SEO / AI</span><span class="priority-tag cold">· COLD</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:50%;background:linear-gradient(90deg,#64748b,#475569)"></div></div><span class="score-num" style="color:var(--muted)">50</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">JVZoo</div><div class="v">Top 5% Vendor</div></div>
+      <div class="sm"><div class="l">Products</div><div class="v">WP plugins, SEO tools</div></div>
+      <div class="sm"><div class="l">Commission</div><div class="v">50%</div></div>
+      <div class="sm"><div class="l">Contact</div><div class="v">waltbayliss.com</div></div>
+    </div>
+    <div class="note">Listed in JVZoo's 2017 Top Vendors. WP + SEO audience. Broad enough buyer base that AI tools pitch would land. Contact via waltbayliss.com or Facebook.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/waltbayliss" target="_blank">FB</a>
+  </div>
+</div>
+
+<div class="card" data-tags="cold video ai jvzoo" data-platform="JVZoo">
+  <div class="card-header">
+    <div class="avatar" style="background:linear-gradient(135deg,#0a1428,#1e3a8a)">HF2</div>
+    <div class="card-name"><h3>Han Fan</h3><div class="sub">JVZoo · Mapify360 · China/USA</div></div>
+    <span class="rank-badge rb-purple">Your Past Co-Launcher</span>
+  </div>
+  <div class="card-body">
+    <div class="niche-row"><span class="niche-tag">📍 Local / Maps / AI</span><span class="priority-tag warm">⚡ WARM</span></div>
+    <div class="score-wrap"><div class="score-track"><div class="score-fill" style="width:65%;background:linear-gradient(90deg,#a78bfa,#7c3aed)"></div></div><span class="score-num" style="color:var(--purple)">65</span></div>
+    <div class="stats-mini">
+      <div class="sm"><div class="l">Co-launch</div><div class="v">Mapify360 with Adrian (Jan 2019)</div></div>
+      <div class="sm"><div class="l">JVZoo</div><div class="v">JVZoo High Performance Jan 2019</div></div>
+      <div class="sm"><div class="l">Specialty</div><div class="v">Local / maps / lead gen</div></div>
+      <div class="sm"><div class="l">History</div><div class="v">Direct co-launch partner</div></div>
+    </div>
+    <div class="note">You co-launched Mapify360 together — featured in JVZoo's January 2019 High Performance Leaders. Direct history = warmest possible intro. He already knows your quality. This is a reunion call, not cold outreach.</div>
+  </div>
+  <div class="card-footer">
+    <a class="btn btn-fb" href="https://www.facebook.com/hanfanpanda" target="_blank">FB (Reconnect)</a>
+  </div>
+</div>
+
+</div><!-- end grid -->
+
+<!-- PLAYBOOK -->
+<div class="playbook">
+  <div class="playbook-inner">
+    <h2>⚡ Outreach Playbook — Claw Brand AI Apr 14</h2>
+    <div class="pb-grid">
+      <div class="pb-col">
+        <h3>🔥 This Week — Do These First</h3>
+        <ul>
+          <li><strong>Joshua Zamora</strong> — SerpSling Apr 7. Email today. Promote his, he'll promote yours.</li>
+          <li><strong>Han Fan</strong> — you co-launched together. Not cold outreach. Just reconnect.</li>
+          <li><strong>Karthik Ramani</strong> — AI AutoBots Pro Apr 16. Perfect 2-day reciprocal window.</li>
+          <li><strong>Jono Armstrong</strong> — Traffic Magnets Apr 11. 3 days before yours.</li>
+          <li><strong>Paul Counts</strong> — AI List Titan Apr 20. Promote theirs, get on their radar.</li>
+        </ul>
+        <h3 style="margin-top:16px">💡 Warm Connections First</h3>
+        <ul>
+          <li><strong>Sorin Asaftei</strong> — Romanian, same space. Natural cultural connection.</li>
+          <li><strong>Neil Napier</strong> — Abhi personally vouches for him. Use Abhi as intro.</li>
+          <li><strong>Ifiok Nkem</strong> — you were both in JVZoo Jan 2019 top list same month. Mention it.</li>
+          <li><strong>Martin Crumlish</strong> — Abhi specifically named him as a great JV partner.</li>
         </ul>
       </div>
-      <div>
-        <h3 style="font-size:13px;color:var(--accent);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px">Email Template (copy & customize)</h3>
-        <div style="background:var(--surface2);border-radius:8px;padding:12px;font-size:12px;color:var(--muted);font-family:monospace;line-height:1.6">
-          Subject: Quick JV question — [First Name]<br><br>
-          Hey [Name],<br><br>
-          Love what you're doing with [their product].<br><br>
-          I'm launching <strong style="color:var(--text)">Claw Brand AI on Apr 14</strong> — AI brand suite, $67 FE, 50% all the way through. CallFluent AI was on JVZoo's weekly Top Sellers list recently, so our pages convert.<br><br>
-          Proposing a swap: I mail hard for [their upcoming launch], you hit mine Apr 14.<br><br>
-          Stats + review access available now.<br><br>
-          Adrian Isfan<br>
-          callfluent.com
-        </div>
+      <div class="pb-col">
+        <h3>📧 Copy-Paste Email Template</h3>
+        <div class="template-box">Subject: Quick JV swap — [Name], you launching [their product]?
+
+Hey [First Name],
+
+Love the work you're doing with [product]. Promoted it to my list and always get solid results.
+
+I'm launching Claw Brand AI on April 14 on JVZoo — AI brand-building suite, $67 FE, 50% all funnel. CallFluent AI just made JVZoo's weekly Top Sellers list, so our pages convert.
+
+Proposing a swap: I mail hard for [their upcoming launch], you hit mine Apr 14.
+
+Stats, review access, and swipes ready to send now.
+
+Worth a quick chat?
+
+Adrian Isfan
+callfluent.com</div>
       </div>
     </div>
   </div>
 </div>
 
 <footer>
-  Built by <a href="https://callfluent.com" target="_blank">Adrian Isfan</a> · 
-  Data from JVZoo · WarriorPlus · MunchEye · JVNotifyPro · 
-  <a href="https://github.com/kngadrian/jv-radar" target="_blank">GitHub</a> · 
+  Built for <a href="https://callfluent.com" target="_blank">Adrian Isfan</a> &nbsp;·&nbsp;
+  Sources: JVZoo Blog · WarriorPlus · MunchEye · JVNotifyPro &nbsp;·&nbsp;
+  <a href="https://github.com/kngadrian/jv-radar" target="_blank">GitHub Repo</a> &nbsp;·&nbsp;
   Updated Mar 29, 2026
 </footer>
 
 <script>
-let currentPlatform = 'all';
-let currentSearch = '';
+let activeF = 'all';
 
-function filterCards() {
-  currentSearch = document.getElementById('searchInput').value.toLowerCase();
-  applyFilters();
-}
-
-function filterPlatform(platform, btn) {
-  currentPlatform = platform;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+function setF(f, btn) {
+  activeF = f;
+  document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
-  applyFilters();
+  filter();
 }
 
-function applyFilters() {
+function filter() {
+  const q = document.getElementById('srch').value.toLowerCase();
   const cards = document.querySelectorAll('.card');
-  let visible = 0;
-  cards.forEach(card => {
-    const platform = card.dataset.platform || '';
-    const tags = card.dataset.tags || '';
-    const text = card.textContent.toLowerCase();
-
-    let showPlatform = true;
-    if (currentPlatform === 'JVZoo') showPlatform = platform.includes('JVZoo');
-    else if (currentPlatform === 'WarriorPlus') showPlatform = platform.includes('WarriorPlus');
-    else if (currentPlatform === 'HOT') showPlatform = tags.includes('hot');
-    else if (currentPlatform === 'AI') showPlatform = tags.includes('ai');
-
-    const showSearch = !currentSearch || text.includes(currentSearch);
-
-    if (showPlatform && showSearch) {
-      card.classList.remove('hidden');
-      visible++;
-    } else {
-      card.classList.add('hidden');
-    }
+  let n = 0;
+  cards.forEach(c => {
+    const tags = (c.dataset.tags || '').toLowerCase();
+    const plat = (c.dataset.platform || '').toLowerCase();
+    const txt = c.textContent.toLowerCase();
+    let show = true;
+    if (activeF === 'hot') show = tags.includes('hot');
+    else if (activeF === 'ai') show = tags.includes('ai');
+    else if (activeF === 'jvzoo') show = plat.includes('jvzoo');
+    else if (activeF === 'wp') show = plat.includes('warriorplus');
+    else if (activeF === 'email') show = c.querySelector('.btn-email') !== null;
+    if (show && q) show = txt.includes(q);
+    c.classList.toggle('hidden', !show);
+    if (!show) return;
+    // don't count section labels
+    if (!c.classList.contains('hidden') && !c.classList.contains('section-label')) n++;
   });
-  document.getElementById('countDisplay').textContent = visible;
+  document.getElementById('cnt').textContent = n || document.querySelectorAll('.card:not(.hidden)').length;
 }
 
-// Animate score bars on load
-window.addEventListener('load', () => {
-  document.querySelectorAll('.score-bar').forEach(bar => {
-    const w = bar.style.width;
-    bar.style.width = '0';
-    setTimeout(() => { bar.style.width = w; }, 200);
+// Animate bars
+window.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.score-fill').forEach(b => {
+    const w = b.style.width; b.style.width = '0';
+    setTimeout(() => { b.style.width = w; }, 300 + Math.random()*200);
   });
+  // init count
+  document.getElementById('cnt').textContent = document.querySelectorAll('.card').length;
 });
 </script>
-
 </body>
 </html>
